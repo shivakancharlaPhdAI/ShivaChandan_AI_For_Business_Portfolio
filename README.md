@@ -57,7 +57,7 @@ Explored Natural Language Processing techniques, including text preprocessing, t
 
 ## Link to the Project Portfolio<br>
 
-**Google Drive Portfolio:** [AI_For_Business – View All Projects](PASTE_GOOGLE_DRIVE_FOLDER_LINK_HERE)
+**Google Drive Portfolio:** [AI_For_Business – View All Projects](https://drive.google.com/drive/folders/1sw52RukRkmFRTH22Rvvr1GrlOIeNaAWq?usp=sharing)
 
 **GitHub Repository:** Applied AI Solutions for Business and Technology
 
