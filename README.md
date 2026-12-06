@@ -23,7 +23,7 @@ I used Generative AI as a supporting learning tool throughout these projects. It
 **Project 1 – Chapter 1: Machine Learning Review**<br>
 Explored machine learning fundamentals, California housing data, data visualization, clustering, regression models, and hyperparameter optimization.
 
-[Project 1 – Google Drive](PASTE_PROJECT_1_GOOGLE_DRIVE_LINK_HERE)
+[Project 1 – Google Drive](https://drive.google.com/drive/folders/1sw52RukRkmFRTH22Rvvr1GrlOIeNaAWq?usp=sharing)
 
 **Project 2 – Chapter 3: Classification**<br>
 Applied classification techniques to build and evaluate machine learning models.
